@@ -140,4 +140,4 @@ O Discord limita as atualizações de atividade a cerca de uma a cada 15 segundo
 
 ## Licença
 
-Escolha uma licença para o seu repositório (por exemplo, MIT) e adicione o arquivo `LICENSE`.
+MIT License
